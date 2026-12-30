@@ -1,6 +1,4 @@
-
-
-WELCOME TO MY PROFILE
+## WELCOME TO MY PROFILE ##
 THIS PROFILE CONTAIN FUTURE RESEARCH ARTICLE AND DATA SCIENCE MODELS The goal of this page is to share my work and research in data science and machine learning. I want to document my research in sports analytics and share my findings with the world. I am preparing to publish my dissertation, and I hope you enjoy the journey with me as I work toward graduate school and my future career.
 
 Right now I am studying for the GMAT exam and learning more about data science and machine learning. I would love to write a book about my research and findings, with Mental Sport Rewire as a future title in my sports analytics career. I also have a website you can check out at https://eriimarie.github.io/mentalsportrewire-podradio.github.io/ and I am working on a podcast that will be available on iHeartRadio and Apple Podcasts in the future.
@@ -47,18 +45,8 @@ In this website you will find more research articles and machine learning models
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=Keras&logoColor=white)
 ![Json](https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![VSCODE](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Pycharm](https://img.shields.io/badge/PyCharm-000000.svg?&style=for-the-badge&logo=PyCharm&logoColor=white)
-![Rstudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=RStudio&logoColor=white)
-![Atom](https://img.shields.io/badge/Atom-66595C?style=for-the-badge&logo=Atom&logoColor=white)
-![PYPI](https://img.shields.io/badge/pypi-3775A9?style=for-the-badge&logo=pypi&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Pytorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Laptop](https://img.shields.io/badge/xiaomi%20laptop-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white)
+
 
 Thanks for stopping by! If you’re a fan of Clark Kent and his journey into the world of Data and Machine Learning
 
-Website: # lin.dataspace.github.io
+Website: lin.dataspace.github.io
