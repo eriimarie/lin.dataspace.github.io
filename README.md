@@ -49,4 +49,4 @@ In this website you will find more research articles and machine learning models
 
 Thanks for stopping by! If you’re a fan of Clark Kent and his journey into the world of Data and Machine Learning
 
-Website: lin.dataspace.github.io
+Website: [https:www. lin.dataspace.github.io](https://eriimarie.github.io/lin.dataspace.github.io/)
