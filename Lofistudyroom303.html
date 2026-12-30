@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lo fi Study Room 303</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="./assets/images/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./assets/images/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="./site.webmanifest" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body class="lofi-page">
+    <main class="lofi-room" id="lofi-study-room-303">
+      <a class="pink-tab" href="./index.html">&larr; Back to profile</a>
+      <section class="lofi-room-panel" aria-labelledby="lofi-room-title">
+        <div
+          class="lofi-weather-effects"
+          id="weather-effects"
+          aria-hidden="true"
+          hidden
+        ></div>
+        <div
+          class="lofi-chimney-smoke"
+          id="chimney-smoke"
+          aria-hidden="true"
+          hidden
+        ></div>
+        <header class="lofi-room-header">
+          <div class="lofi-room-brand">
+            <h1 id="lofi-room-title">Room 303</h1>
+            <p class="lofi-room-eyebrow">A little space to focus</p>
+          </div>
+          <nav class="lofi-room-nav" aria-label="Room navigation">
+            <a href="#room-intro" id="how-it-works">How it works</a>
+            <button id="quiet-mode" type="button" aria-pressed="false">
+              Quiet mode
+            </button>
+          </nav>
+        </header>
+        <div class="lofi-room-dashboard">
+          <div class="lofi-room-left-column">
+            <section class="lofi-pomodoro-timer" aria-labelledby="timer-title">
+              <p class="lofi-room-eyebrow">Focus session</p>
+              <h2 id="timer-title">Focus</h2>
+              <div
+                class="lofi-timer-modes"
+                role="group"
+                aria-label="Timer mode"
+              >
+                <button
+                  class="lofi-timer-button"
+                  type="button"
+                  data-timer-mode="pomodoro"
+                  data-duration="25"
+                  aria-pressed="true"
+                >
+                  Focus
+                </button>
+                <button
+                  class="lofi-timer-button"
+                  type="button"
+                  data-timer-mode="short-break"
+                  data-duration="5"
+                  aria-pressed="false"
+                >
+                  Short break
+                </button>
+                <button
+                  class="lofi-timer-button"
+                  type="button"
+                  data-timer-mode="long-break"
+                  data-duration="15"
+                  aria-pressed="false"
+                >
+                  Long break
+                </button>
+              </div>
+              <output id="timer" aria-label="Time remaining">25:00</output>
+              <div class="lofi-timer-controls">
+                <button
+                  class="lofi-timer-button"
+                  id="startButton"
+                  type="button"
+                  aria-controls="timer"
+                >
+                  Start focusing
+                </button>
+                <button
+                  class="lofi-timer-button"
+                  id="resetButton"
+                  type="button"
+                  aria-controls="timer"
+                >
+                  Reset
+                </button>
+              </div>
+              <p id="timer-status" role="status" aria-live="polite">
+                Session 1 of 4
+              </p>
+            </section>
+
+            <section class="lofi-player-panel" aria-label="Study music">
+              <h2 class="lofi-player-title">Spotify playlist preview</h2>
+              <div class="lofi-player" id="lofi-player">
+                <div class="lofi-content">
+                  <div class="lofi-embed" id="lofi-embed">
+                    <iframe
+                      title="Play Lofi Girl on Spotify"
+                      src="https://open.spotify.com/embed/playlist/0vvXsWCC9xrXsKd4FyS8kM?utm_source=generator&theme=0"
+                      allow="
+                        autoplay;
+                        clipboard-write;
+                        encrypted-media;
+                        fullscreen;
+                        picture-in-picture;
+                      "
+                      loading="lazy"
+                      referrerpolicy="strict-origin-when-cross-origin"
+                    ></iframe>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <section
+            class="lofi-room-welcome"
+            id="room-intro"
+            aria-labelledby="welcome-title"
+          >
+            <p class="lofi-room-greeting" id="time-greeting">
+              <span id="time-greeting-period">Good evening</span>,
+              <span id="recipient-display">friend</span>
+            </p>
+            <h2 id="welcome-title">Focus on your goals, not your fears.</h2>
+            <p>Golden hour, good music, and one thing at a time.</p>
+            <div class="lofi-recipient-entry" id="recipient-entry">
+              <label for="recipient-name">Make this room yours</label>
+              <input
+                id="recipient-name"
+                type="text"
+                name="recipient"
+                autocomplete="given-name"
+                maxlength="32"
+                placeholder="Your name"
+              />
+            </div>
+          </section>
+
+          <aside class="lofi-room-side-column" aria-label="Room messages">
+            <a
+              class="lofi-discord-button"
+              href="https://discord.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Open Discord in a new tab"
+            >
+              Join My Discord
+            </a>
+            <section
+              class="lofi-system-message"
+              id="system-message"
+              aria-labelledby="system-message-title"
+            >
+              <header>
+                <span id="system-message-title">System message</span>
+                <button
+                  class="lofi-system-close"
+                  id="dismiss-message"
+                  type="button"
+                  aria-label="Close system message"
+                >
+                  ×
+                </button>
+              </header>
+              <div id="system-message-copy" aria-live="polite">
+                <div id="system-error-copy">
+                  <p class="lofi-system-error" id="system-message-error">
+                    ERROR 004: PERFECTION NOT FOUND
+                  </p>
+                  <p id="system-message-description">
+                    You do not have to do it all. One small step is enough.
+                  </p>
+                  <p id="system-message-prompt">Continue with what you have?</p>
+                </div>
+                <div id="room-help-copy" hidden>
+                  <p>Hello! I hope you enjoy your study room.</p>
+                  <p>
+                    Use the timer to study or practice. Relax with the included
+                    Spotify lo-fi playlist, or visit
+                    <a
+                      href="https://spotify.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Spotify.com</a
+                    >
+                    to find your own music.
+                  </p>
+                  <p>
+                    Choose a weather tab to change the room image and ambient
+                    sound. Rain and snow fall, clouds drift, and thunderstorms
+                    flash. Quiet mode pauses the current music and sounds, plays
+                    a night sound, and shows a sleeping koala.
+                  </p>
+                  <p>
+                    Futuristic mode offers a break-free 60-minute study timer,
+                    random daily focus missions, Nightride FM radio, and Zephyr,
+                    a study-planning assistant inspired by Jarvis Desktop.
+                    The desktop link opens the Jarvis-inspired online experience.
+                  </p>
+                </div>
+              </div>
+              <button
+                class="lofi-system-continue"
+                id="continue-message"
+                type="button"
+              >
+                I CONTINUE
+              </button>
+            </section>
+            <p
+              class="lofi-goodbye-message"
+              id="system-message-goodbye"
+              role="status"
+              aria-live="polite"
+              hidden
+            >
+              Goodbye!
+            </p>
+          </aside>
+        </div>
+        <section class="lofi-quiet-screen" id="quiet-screen" hidden>
+          <img
+            src="./assets/images/sleepingkoala.png"
+            alt="A koala sleeping under the stars"
+          />
+          <p>Quiet mode is on. Rest easy.</p>
+          <audio
+            id="quiet-mode-audio"
+            src="./assets/audio/eryliaa-night-forest-with-frogs-and-crickets-for-sleep-451153.mp3"
+            preload="none"
+            loop
+          ></audio>
+        </section>
+        <footer class="lofi-room-footer">
+          <section class="lofi-weather-panel" aria-labelledby="weather-title">
+            <h2 id="weather-title">Change the weather</h2>
+            <div
+              class="lofi-sound-controls"
+              role="group"
+              aria-label="Ambient sounds"
+            >
+              <div class="lofi-sound-control">
+                <button
+                  class="lofi-thunderstorm-button lofi-sound-button"
+                  type="button"
+                  data-sound-button
+                  data-sound-label="Thunderstorm"
+                  data-weather-image="./assets/images/thunderstorm.jpg"
+                  data-weather-effect="thunderstorm"
+                  aria-controls="thunderstorm-audio"
+                  aria-label="Play thunderstorm sound"
+                  aria-pressed="false"
+                >
+                  Thunderstorm
+                </button>
+                <audio
+                  id="thunderstorm-audio"
+                  src="./assets/audio/thunderstorm.mp3"
+                  preload="none"
+                  loop
+                ></audio>
+              </div>
+              <div class="lofi-sound-control">
+                <button
+                  class="lofi-rain-button lofi-sound-button"
+                  type="button"
+                  data-sound-button
+                  data-sound-label="Rain"
+                  data-weather-image="./assets/images/rain.jpg"
+                  data-weather-effect="rain"
+                  aria-controls="rain-audio"
+                  aria-label="Play rain sound"
+                  aria-pressed="false"
+                >
+                  Rain
+                </button>
+                <audio
+                  id="rain-audio"
+                  src="./assets/audio/Rain-sound-clean.wav"
+                  preload="none"
+                  loop
+                ></audio>
+              </div>
+              <div class="lofi-sound-control">
+                <button
+                  class="lofi-snow-button lofi-sound-button"
+                  type="button"
+                  data-sound-button
+                  data-sound-label="Snowy"
+                  data-weather-image="./assets/images/snow.jpg"
+                  data-weather-effect="snow"
+                  aria-controls="snow-audio"
+                  aria-label="Play snowy sound"
+                  aria-pressed="false"
+                >
+                  Snowy
+                </button>
+                <audio
+                  id="snow-audio"
+                  src="./assets/audio/snow.mp3"
+                  preload="none"
+                  loop
+                ></audio>
+              </div>
+              <div class="lofi-sound-control">
+                <button
+                  class="lofi-sunny-button lofi-sound-button is-selected"
+                  type="button"
+                  data-sound-button
+                  data-sound-label="Sunny"
+                  aria-controls="sunny-audio"
+                  aria-label="Play sunny sound"
+                  aria-pressed="false"
+                >
+                  Sunny
+                </button>
+                <audio
+                  id="sunny-audio"
+                  src="./assets/audio/ocean.mp3"
+                  preload="none"
+                  loop
+                ></audio>
+              </div>
+              <div class="lofi-sound-control">
+                <button
+                  class="lofi-cloudy-button lofi-sound-button"
+                  type="button"
+                  data-sound-button
+                  data-sound-label="Cloudy"
+                  data-weather-image="./assets/images/cloudy.jpg"
+                  data-weather-effect="cloudy"
+                  aria-controls="cloudy-audio"
+                  aria-label="Play cloudy sound"
+                  aria-pressed="false"
+                >
+                  Cloudy
+                </button>
+                <audio
+                  id="cloudy-audio"
+                  src="./assets/audio/thunderstorm.mp3"
+                  preload="none"
+                  loop
+                ></audio>
+              </div>
+              <div class="lofi-sound-control">
+                <button
+                  class="lofi-futuristic-button lofi-sound-button"
+                  type="button"
+                  data-sound-button
+                  data-sound-label="Futuristic"
+                  data-weather-page="./futuristic.html"
+                  aria-controls="futuristic-audio"
+                  aria-label="Play futuristic sound"
+                  aria-pressed="false"
+                >
+                  Futuristic
+                </button>
+                <audio
+                  id="futuristic-audio"
+                  src="./assets/audio/futuristic.mp3"
+                  preload="none"
+                  loop
+                ></audio>
+              </div>
+            </div>
+          </section>
+        </footer>
+        <a
+          class="lofi-notion-link"
+          href="https://www.notion.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Open Notion in a new tab"
+          aria-label="Open Notion.com in a new tab"
+        >
+          <img src="./assets/images/notion.png" alt="Notion" width="48" height="48" />
+        </a>
+      </section>
+      <footer class="lofi-credits" aria-label="Copyright and media credits">
+        <details class="lofi-credits-details">
+          <summary aria-label="Show copyright and media credits">
+            Copyright ©2026
+          </summary>
+          <div class="lofi-credits-popover">
+            <p>© 2026 Room 303. Original page design and code.</p>
+            <p>
+              Room 303 is my original page design and code. It explores a
+              productive lo-fi study environment.
+            </p>
+            <p>
+              Both pages use AI-assisted tools to explore and demonstrate their
+              creative and productivity potential.
+            </p>
+            <p>
+              Images: AI-generated with Bing; additional images from
+              <a
+                href="https://pixabay.com/images/search/lofi/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Pixabay's lofi image collection</a
+              >.
+            </p>
+            <p>
+              Sound effects:
+              <a
+                href="https://pixabay.com/sound-effects/search/futuristic/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Pixabay sound effects</a
+              >.
+            </p>
+          </div>
+        </details>
+      </footer>
+    </main>
+  </body>
+</html>
