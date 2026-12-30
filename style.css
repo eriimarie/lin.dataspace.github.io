@@ -566,7 +566,7 @@ nav ul li a:hover {
   padding: clamp(1rem, 2vw, 1.5rem);
   border: 3px solid #000;
   border-radius: 12px;
-  background-image: url("./assets/images/sunnydays.jpg");
+  background-image: url("sunnydays.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -1328,7 +1328,7 @@ nav ul li a:hover {
   padding: clamp(1rem, 2vw, 1.5rem);
   border: 3px solid #000;
   border-radius: 12px;
-  background-image: url("./assets/images/futuristic.png");
+  background-image: url("futuristic.png");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
