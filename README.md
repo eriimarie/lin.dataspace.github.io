@@ -7,7 +7,7 @@ Right now I am studying for the GMAT exam and learning more about data science a
 
 In this website you will find more research articles and machine learning models as I continue developing my learning and research skills. My goal is to become a Data Scientist or Machine Learning Engineer. I hope you support me in my journey to go back to school and pursue this caree
 
-Technicall Skills
+## Technical Skills ##
 ![SAS](https://img.shields.io/badge/SAS-007ACC?style=for-the-badge&logo=sas&logoColor=white)
 ![Spatial Analysis](https://img.shields.io/badge/Spatial_Analysis-3A6EA5?style=for-the-badge&logo=globe&logoColor=white)
 ![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
